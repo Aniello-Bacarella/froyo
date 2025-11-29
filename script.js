@@ -19,3 +19,19 @@ function countFlavors(flavorsArray) {
 
   return flavorCount;
 }
+
+function displayCounts(counts) {
+  console.log("Your order summary:");
+  for (let flavor in counts) {
+    console.log(`${flavor}: ${counts[flavor]}`);
+  }
+}
+
+function main() {
+  const input = userInput();
+  const flavorsArray = countFlavors(input);
+  const flavorCount = countFlavors(flavorsArray);
+  displayResullts(flavorCount);
+}
+
+main();
