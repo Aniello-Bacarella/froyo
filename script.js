@@ -31,7 +31,7 @@ function main() {
   const input = userInput();
   const flavorsArray = parseInput(input);
   const flavorCount = countFlavors(flavorsArray);
-  displayResults(flavorCount);
+  displayCounts(flavorCount);
 }
 
 main();
